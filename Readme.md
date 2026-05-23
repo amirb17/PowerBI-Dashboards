@@ -129,13 +129,10 @@ Users can:
 ## 📁 Project Structure
 
 ```text
-Data Jobs Dashboard
+PowerBI-Dashboards
 │
-├── Dataset
-├── Power BI Report (.pbix)
-├── Dashboard Pages
-├── README.md
-└── Assets
+├── Jobs Dashboard.pbix
+└── README.md
 ```
 
 ---
